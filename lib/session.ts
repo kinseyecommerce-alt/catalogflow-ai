@@ -1,3 +1,4 @@
+import { cache } from "react";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 
@@ -21,7 +22,7 @@ export async function requireSession() {
   return session;
 }
 
-export async function getCurrentUser() {
+export const getCurrentUser = cache(async () => {
   const session = await requireSession();
 
   const user = await prisma.user.findUnique({
@@ -43,5 +44,5 @@ export async function getCurrentUser() {
   }
 
   return user;
-}
+});
 
