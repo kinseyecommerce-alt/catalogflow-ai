@@ -251,6 +251,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
                   <button
                     className={`${secondaryButtonClass} disabled:cursor-not-allowed disabled:opacity-50`}
                     disabled={!imageReadiness.canGenerateListing}
+                    title={!imageReadiness.canGenerateListing ? imageReadiness.message : undefined}
                     type="submit"
                   >
                     Generate all listings
@@ -280,6 +281,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
                   <button
                     className={`${buttonClass} disabled:cursor-not-allowed disabled:opacity-50`}
                     disabled={!imageReadiness.isMarketplaceReady}
+                    title={!imageReadiness.isMarketplaceReady ? imageReadiness.message : undefined}
                     type="submit"
                   >
                     Push marketplace
