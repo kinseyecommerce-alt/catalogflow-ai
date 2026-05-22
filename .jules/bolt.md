@@ -1,0 +1,3 @@
+## 2024-05-22 - Prevent redundant Prisma queries in Next.js App Router
+**Learning:** In the Next.js App Router, layout and page components are often rendered in the same pass. If custom data-fetching functions like Prisma queries (e.g., `getCurrentUser`) are called in both layouts and pages, it results in redundant database calls for a single request lifecycle.
+**Action:** Always wrap custom data-fetching functions (like Prisma queries) with `React.cache()` to memoize the promise during a single render request and prevent these redundant database calls across components like layouts and pages.
