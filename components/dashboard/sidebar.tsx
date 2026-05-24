@@ -66,7 +66,7 @@ export function Sidebar({ user }: SidebarProps) {
 
           return (
             <Link
-              className="flex h-10 items-center gap-3 rounded-md px-3 text-sm font-medium text-muted transition hover:bg-paper hover:text-ink"
+              className="flex h-10 items-center gap-3 rounded-md px-3 text-sm font-medium text-muted transition hover:bg-paper hover:text-ink focus-visible:bg-paper focus-visible:text-ink focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-moss/10"
               href={item.href}
               key={item.href}
             >
