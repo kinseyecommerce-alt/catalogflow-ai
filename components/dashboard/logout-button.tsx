@@ -19,7 +19,7 @@ export function LogoutButton() {
 
   return (
     <button
-      className="flex h-10 w-full items-center gap-2 rounded-md border border-line bg-white px-3 text-sm font-medium text-ink transition hover:border-moss hover:text-moss disabled:opacity-60"
+      className="flex h-10 w-full items-center gap-2 rounded-md border border-line bg-white px-3 text-sm font-medium text-ink transition hover:border-moss hover:text-moss focus-visible:border-moss focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-moss/10 disabled:opacity-60"
       type="button"
       onClick={logout}
       disabled={isLoading}
