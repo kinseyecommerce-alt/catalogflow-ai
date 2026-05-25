@@ -61,10 +61,10 @@ export const textareaClass =
   "min-h-24 w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink outline-none transition focus:border-moss focus:ring-4 focus:ring-moss/10";
 
 export const buttonClass =
-  "inline-flex h-10 items-center justify-center rounded-md bg-ink px-4 text-sm font-semibold text-white transition hover:bg-moss";
+  "inline-flex h-10 items-center justify-center rounded-md bg-ink px-4 text-sm font-semibold text-white transition hover:bg-moss focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-moss/20";
 
 export const secondaryButtonClass =
-  "inline-flex h-10 items-center justify-center rounded-md border border-line bg-white px-4 text-sm font-semibold text-ink transition hover:border-moss hover:text-moss";
+  "inline-flex h-10 items-center justify-center rounded-md border border-line bg-white px-4 text-sm font-semibold text-ink transition hover:border-moss hover:text-moss focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-moss/10";
 
 export function DataPanel({ children }: { children: ReactNode }) {
   return <section className="rounded-lg border border-line bg-white p-5 shadow-sm">{children}</section>;
