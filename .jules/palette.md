@@ -1,0 +1,3 @@
+## 2024-05-24 - Interactive Elements Missing Focus Indicators
+**Learning:** Many interactive components (buttons, custom links) across the app's design system were missing clear visual focus indicators, relying only on default browser outlines or hover states. This is a common accessibility anti-pattern that makes keyboard navigation difficult.
+**Action:** When adding new interactive elements (buttons, links, custom toggles), always include explicit `focus-visible` styles using the design system's utility classes (e.g., `focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-moss/20` or `/10` for inputs) to ensure keyboard users have clear visual feedback without compromising mouse-click aesthetics.
