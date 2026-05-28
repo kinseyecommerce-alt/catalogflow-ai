@@ -1,0 +1,3 @@
+## 2024-05-14 - Standardizing Keyboard Accessibility Focus Rings
+**Learning:** The application uses custom Tailwind color tokens like `moss`, `ink`, and `paper`. In order to provide a consistent and accessible keyboard navigation experience, it is important to explicitly add `focus-visible` utilities across interactive elements (links, buttons) that complement these custom tokens.
+**Action:** When adding or modifying interactive UI components, use `outline-none focus-visible:ring-4 focus-visible:ring-moss/10` (or `ring-moss/20` for dark backgrounds) to ensure keyboard focus states are clearly visible and follow the established design system without conflicting with native outlines.
